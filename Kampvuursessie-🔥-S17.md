@@ -1,0 +1,1 @@
+<img width="600"  src="https://github.com/TessaViergever/S13-your-tribe-for-life-team-lead/assets/112861180/4bde7f8b-de7e-49f4-81da-c9926ed20cf9" >
